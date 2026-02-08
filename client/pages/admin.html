@@ -1,0 +1,65 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WatchShop</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div id="nav" class="nav"></div>
+    <div id="toast" class="toast" style="display:none"></div>
+
+  <h1 class="h1">Admin</h1>
+  <p class="muted">Manage watches and view aggregated stats.</p>
+
+  <div class="two">
+    <div class="card" style="padding:12px">
+      <h3 style="margin:0 0 10px">Create / Update Watch</h3>
+      <div class="form" id="form">
+        <input id="wid" class="input" placeholder="Watch ID (empty = create)" />
+        <input id="name" class="input" placeholder="Name" />
+        <input id="brand" class="input" placeholder="Brand" />
+        <div class="two">
+          <input id="price" class="input" type="number" placeholder="Price" />
+          <input id="stock" class="input" type="number" placeholder="Stock" />
+        </div>
+        <div class="two">
+          <select id="movement" class="input">
+            <option value="quartz">quartz</option>
+            <option value="automatic">automatic</option>
+            <option value="mechanical">mechanical</option>
+            <option value="smart">smart</option>
+          </select>
+          <select id="gender" class="input">
+            <option value="unisex">unisex</option>
+            <option value="men">men</option>
+            <option value="women">women</option>
+          </select>
+        </div>
+        <input id="image" class="input" placeholder="Image URL (optional)" />
+        <button id="save" class="btn primary">Save</button>
+        <button id="del" class="btn danger">Delete</button>
+      </div>
+      <div class="muted small" style="margin-top:10px">
+        Advanced updates: use stock change and images actions in the list below.
+      </div>
+    </div>
+
+    <div class="card" style="padding:12px">
+      <h3 style="margin:0 0 10px">Stats (Aggregation)</h3>
+      <button id="sales" class="btn primary">Sales by brand</button>
+      <button id="top" class="btn" style="margin-left:8px">Top watches</button>
+      <div id="stats" style="margin-top:10px"></div>
+    </div>
+  </div>
+
+  <h2 style="margin:16px 0 6px">Watches</h2>
+  <div id="list"></div>
+
+  <script type="module" src="../js/pages/admin.js"></script>
+
+  </div>
+</body>
+</html>

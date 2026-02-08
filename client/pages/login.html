@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WatchShop</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div id="nav" class="nav"></div>
+    <div id="toast" class="toast" style="display:none"></div>
+
+  <h1 class="h1">Login</h1>
+  <div class="two">
+    <div class="card" style="padding:12px">
+      <h3 style="margin:0 0 10px">Login</h3>
+      <div class="form">
+        <input id="email" class="input" placeholder="Email" value="user@watchshop.test">
+        <input id="pass" class="input" placeholder="Password" type="password" value="User123!">
+        <button id="login" class="btn primary">Login</button>
+      </div>
+      <div class="muted small" style="margin-top:10px">Seeded accounts: admin@watchshop.test / Admin123! and user@watchshop.test / User123!</div>
+    </div>
+
+    <div class="card" style="padding:12px">
+      <h3 style="margin:0 0 10px">Register</h3>
+      <div class="form">
+        <input id="rname" class="input" placeholder="Name">
+        <input id="remail" class="input" placeholder="Email">
+        <input id="rpass" class="input" placeholder="Password (6+)" type="password">
+        <button id="register" class="btn">Create account</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="../js/pages/login.js"></script>
+
+  </div>
+</body>
+</html>

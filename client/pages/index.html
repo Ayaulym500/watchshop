@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WatchShop</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div id="nav" class="nav"></div>
+    <div id="toast" class="toast" style="display:none"></div>
+
+  <h1 class="h1">Catalog</h1>
+  <p class="muted">Search, filter and open a watch to buy.</p>
+
+  <div class="card" style="padding:12px">
+    <div class="two">
+      <input id="search" class="input" placeholder="Search (text index): Seiko, Casio..." />
+      <select id="brand" class="input">
+        <option value="">All brands</option>
+      </select>
+    </div>
+    <div class="two" style="margin-top:10px">
+      <select id="movement" class="input">
+        <option value="">Any movement</option>
+        <option value="automatic">automatic</option>
+        <option value="quartz">quartz</option>
+        <option value="mechanical">mechanical</option>
+        <option value="smart">smart</option>
+      </select>
+      <select id="sort" class="input">
+        <option value="createdAt">Newest</option>
+        <option value="price">Price</option>
+        <option value="avgRating">Rating</option>
+        <option value="stock">Stock</option>
+      </select>
+    </div>
+    <div class="two" style="margin-top:10px">
+      <input id="minPrice" class="input" type="number" placeholder="Min price" />
+      <input id="maxPrice" class="input" type="number" placeholder="Max price" />
+    </div>
+    <div style="display:flex;gap:10px;margin-top:10px">
+      <button id="apply" class="btn primary">Apply</button>
+      <button id="reset" class="btn">Reset</button>
+    </div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+
+  <div class="row" style="margin-top:12px">
+    <button id="prev" class="btn">Prev</button>
+    <div class="muted small" id="pager"></div>
+    <button id="next" class="btn">Next</button>
+  </div>
+
+  <script type="module" src="../js/pages/index.js"></script>
+
+  </div>
+</body>
+</html>
